@@ -1,0 +1,5 @@
+# Não commites ficheiros de ambiente ou temporários
+.env
+.env.local
+node_modules/
+*.log
